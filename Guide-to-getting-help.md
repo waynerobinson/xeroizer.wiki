@@ -14,7 +14,7 @@ Don't forget to check closed issues as well!  Sometimes design decisions mean wh
 ## 3. Check your API Keys are Current
 
 ## 4. Check what your requests are doing
-Xero offer a handy tool to show what your requests against their API are doing.  You can find it [here](http://api[here](http://api.xero.com/).
+Xero offer a handy tool to show what your requests against their API are doing.  You can find it [here](http://api.xero.com/).
 
 ## 5. Log an issue
 If you've done all the above steps and still can't resolve your issue, provide the following information when you're logging your issue:
